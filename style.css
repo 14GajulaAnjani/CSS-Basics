@@ -1,0 +1,16 @@
+body{
+    background-color: #f72585;
+}
+header{
+    color:#3a0ca3;
+}
+span{
+    color: red;
+}
+article{
+    color:white;
+}
+.pId{
+   color:black;
+font-size: 30px;
+}
